@@ -1,0 +1,11 @@
+{"id":"auth-01","timestamp":"2026-01-01T12:00:00Z","kind":"login_failed","source":"192.0.2.10","account":"demo"}
+{"id":"auth-02","timestamp":"2026-01-01T12:00:03Z","kind":"login_failed","source":"192.0.2.10","account":"demo"}
+{"id":"net-01","timestamp":"2026-01-01T12:00:05Z","kind":"connection_denied","source":"198.51.100.10","destination":"203.0.113.12","port":22}
+{"id":"auth-03","timestamp":"2026-01-01T12:00:08Z","kind":"login_failed","source":"192.0.2.10","account":"demo"}
+{"id":"net-02","timestamp":"2026-01-01T12:00:09Z","kind":"connection_denied","source":"198.51.100.10","destination":"203.0.113.12","port":25}
+{"id":"auth-04","timestamp":"2026-01-01T12:00:12Z","kind":"login_failed","source":"192.0.2.10","account":"demo"}
+{"id":"net-03","timestamp":"2026-01-01T12:00:17Z","kind":"connection_denied","source":"198.51.100.10","destination":"203.0.113.12","port":53}
+{"id":"auth-05","timestamp":"2026-01-01T12:00:21Z","kind":"login_failed","source":"192.0.2.10","account":"demo"}
+{"id":"net-04","timestamp":"2026-01-01T12:00:24Z","kind":"connection_denied","source":"198.51.100.10","destination":"203.0.113.12","port":80}
+{"id":"net-05","timestamp":"2026-01-01T12:00:27Z","kind":"connection_denied","source":"198.51.100.10","destination":"203.0.113.12","port":443}
+{"id":"net-06","timestamp":"2026-01-01T12:00:31Z","kind":"connection_denied","source":"198.51.100.10","destination":"203.0.113.12","port":3389}
